@@ -4,7 +4,7 @@ import 'package:http/http.dart' as http;
 
 class ApiService {
   static const String baseUrl =
-      'https://cuddly-engine-r76pv47xgv5jhp5v-4000.app.github.dev';
+      'https://discount-bazzar.onrender.com';
 
 
   static Future<List<Map<String, dynamic>>> getMyNotifications({
